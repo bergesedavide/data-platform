@@ -1,0 +1,3 @@
+source: csv
+file_path: data/raw/client_demo/sales.csv
+target_table: sales
